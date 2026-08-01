@@ -756,17 +756,29 @@ setEditingDraftId={setEditingDraftId}
 )}
 
       {/* Scheduled Posts */}
+
 {activeTab === "scheduled" && (
 
-<ScheduledSection
+<div className="scheduled-layout">
 
-scheduledPosts={scheduledPosts}
+    <div className="scheduled-calendar">
 
-role={role}
+        <CalendarView />
 
-setEditingScheduledId={setEditingScheduledId}
+    </div>
 
-/>
+    <div className="scheduled-posts">
+
+        <ScheduledSection
+            scheduledPosts={scheduledPosts}
+            role={role}
+            setEditingScheduledId={setEditingScheduledId}
+        />
+
+    </div>
+
+</div>
+
 )}
 
 {activeTab === "published" && (
@@ -779,7 +791,7 @@ posts={publishedPosts}
 
 )}
 
-<CalendarView />
+
 
 
 {

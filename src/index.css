@@ -1,13 +1,306 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+/* ============================================================
+   PREMIUM DESIGN SYSTEM v1.0
+   Project Redesign
+============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+/* ============================================================
+   RESET
+============================================================ */
+
+*,
+*::before,
+*::after{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+html{
+    scroll-behavior:smooth;
+    -webkit-text-size-adjust:100%;
+}
+
+body{
+    min-height:100vh;
+}
+
+img,
+picture,
+svg,
+video{
+    display:block;
+    max-width:100%;
+}
+
+button,
+input,
+textarea,
+select{
+    font:inherit;
+}
+
+a{
+    color:inherit;
+    text-decoration:none;
+}
+
+ul{
+    list-style:none;
+}
+
+/* ============================================================
+   DESIGN TOKENS
+============================================================ */
+
+:root{
+
+/*--------------------------------------------------
+ COLORS
+--------------------------------------------------*/
+
+--background:#F8F7F4;
+
+--surface:#FFFFFF;
+
+--surface-alt:#F2F1ED;
+
+--surface-dark:#252525;
+
+--text-primary:#262626;
+
+--text-secondary:#6E6E73;
+
+--text-muted:#9B9B9B;
+
+--border:#E5E5E5;
+
+--border-light:#F2F2F2;
+
+--primary:#1E1E1E;
+
+--primary-hover:#333333;
+
+--accent:#D8C4A8;
+
+--success:#3FA46A;
+
+--danger:#D04E4E;
+
+--warning:#F0AE3C;
+
+/*--------------------------------------------------
+ TYPOGRAPHY
+--------------------------------------------------*/
+
+--font-heading:'Cormorant Garamond',serif;
+
+--font-body:'Inter',sans-serif;
+
+--display:4.8rem;
+
+--h1:3.5rem;
+
+--h2:2.5rem;
+
+--h3:1.8rem;
+
+--h4:1.35rem;
+
+--body-lg:1.125rem;
+
+--body:1rem;
+
+--small:.92rem;
+
+--tiny:.8rem;
+
+/*--------------------------------------------------
+ SPACING
+--------------------------------------------------*/
+
+--space-1:4px;
+
+--space-2:8px;
+
+--space-3:12px;
+
+--space-4:16px;
+
+--space-5:20px;
+
+--space-6:24px;
+
+--space-7:32px;
+
+--space-8:40px;
+
+--space-9:56px;
+
+--space-10:72px;
+
+--space-11:96px;
+
+/*--------------------------------------------------
+ BORDER RADIUS
+--------------------------------------------------*/
+
+--radius-sm:8px;
+
+--radius-md:14px;
+
+--radius-lg:20px;
+
+--radius-xl:28px;
+
+--radius-pill:999px;
+
+/*--------------------------------------------------
+ SHADOWS
+--------------------------------------------------*/
+
+--shadow-xs:
+0 1px 2px rgba(0,0,0,.04);
+
+--shadow-sm:
+0 4px 12px rgba(0,0,0,.06);
+
+--shadow-md:
+0 10px 30px rgba(0,0,0,.08);
+
+--shadow-lg:
+0 25px 60px rgba(0,0,0,.12);
+
+/*--------------------------------------------------
+ TRANSITIONS
+--------------------------------------------------*/
+
+--transition:
+all .30s cubic-bezier(.4,0,.2,1);
+
+}
+
+/* ============================================================
+   GLOBAL
+============================================================ */
+
+body{
+
+font-family:var(--font-body);
+
+background:var(--background);
+
+color:var(--text-primary);
+
+font-size:16px;
+
+line-height:1.65;
+
+font-weight:400;
+
+letter-spacing:-0.02em;
+
+text-rendering:optimizeLegibility;
+
+-webkit-font-smoothing:antialiased;
+
+-moz-osx-font-smoothing:grayscale;
+
+overflow-x:hidden;
+
+}
+
+/* ============================================================
+   TYPOGRAPHY
+============================================================ */
+
+h1,h2,h3,h4,h5,h6{
+
+font-family:var(--font-heading);
+
+font-weight:600;
+
+line-height:1.1;
+
+letter-spacing:-.04em;
+
+color:var(--text-primary);
+
+}
+
+h1{
+
+font-size:var(--h1);
+
+margin-bottom:24px;
+
+}
+
+h2{
+
+font-size:var(--h2);
+
+margin-bottom:20px;
+
+}
+
+h3{
+
+font-size:var(--h3);
+
+margin-bottom:18px;
+
+}
+
+h4{
+
+font-size:var(--h4);
+
+margin-bottom:16px;
+
+}
+
+p{
+
+color:var(--text-secondary);
+
+margin-bottom:16px;
+
+}
+
+strong{
+
+font-weight:700;
+
+color:var(--text-primary);
+
+}
+
+/* ============================================================
+   LINKS
+============================================================ */
+
+a{
+
+transition:var(--transition);
+
+}
+
+a:hover{
+
+opacity:.8;
+
+}
+
+/* ============================================================
+   TEXT SELECTION
+============================================================ */
+
+::selection{
+
+background:#262626;
+
+color:white;
+
 }
